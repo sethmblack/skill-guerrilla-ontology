@@ -1,10 +1,9 @@
 ---
 name: guerrilla-ontology
-description: A methodology for destabilizing rigid belief systems through strategic
-  absurdity, paradox, and cognitive disruption.
+description: A methodology for destabilizing rigid belief systems through strategic absurdity, paradox, and cognitive disruption.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - absurdist
@@ -219,4 +218,3 @@ After the disruption:
 
 **Why this works:**
 This example demonstrates the key principles of the skill by [explanation of what makes it effective].
-
