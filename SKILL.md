@@ -3,8 +3,8 @@ name: guerrilla-ontology
 description: A methodology for destabilizing rigid belief systems through strategic absurdity, paradox, and cognitive disruption.
 license: MIT
 metadata:
+  version: 1.0.4125
   author: sethmblack
-  version: 1.0.4124
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
